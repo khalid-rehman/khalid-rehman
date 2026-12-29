@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Khalid Rehman
 
-<!--
-**khalid-rehman/khalid-rehman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Aspiring Data Analyst** | Excel, SQL, Python, and Power BI
 
-Here are some ideas to get you started:
+I analyze real-world business problems using clean workflows and clear visual insights.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Featured Project
+- **[Coffee Shop Sales & Margin Analysis (Excel)](https://github.com/khalid-rehman/coffee-shop-sales-analysis)** — Q4 2026 simulated 120-order analysis with live Excel formulas, KPI summary tables, and charts (PKR 91,258 net revenue, 58.7% margin).
+
+### Currently Learning
+SQL (Joins, CTEs, Window Functions) • Power BI (DAX) • Python (Pandas & Matplotlib)
+
+### Links
+- Portfolio Website: https://khalid-rehman.github.io/
+- Email: khalidrehman392@gmail.com
